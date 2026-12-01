@@ -1,1 +1,0 @@
-import{Ln as e,Nn as t,Rn as n,Xn as r,dt as i,l as a,nr as o,qn as s}from"./index-3I5yzL0I.js";var c=n({__name:`View`,setup(n){return(n,i)=>{let c=r(`router-view`);return s(),t(a,null,{default:o(()=>[e(c)]),_:1})}}}),l=n({__name:`Default`,setup(n){return(n,r)=>(s(),t(i,null,{default:o(()=>[e(c)]),_:1}))}});export{l as default};
