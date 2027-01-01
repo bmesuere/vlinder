@@ -2984,10 +2984,10 @@ vue@^3.5.46:
     "@vue/server-renderer" "3.5.46"
     "@vue/shared" "3.5.46"
 
-vuetify@4.3.5:
-  version "4.3.5"
-  resolved "https://registry.yarnpkg.com/vuetify/-/vuetify-4.3.5.tgz#66aab2e86f9862e68f7cbb68b68ee9dac7897e15"
-  integrity sha512-X8TnMiylCsr3+qMpwMMCEnKCV88RDLjnqUR7RTGPsc2hVTan9o2XcZApcN+SHf0WdgfHD7iw8Cxwq84Tp1aVkw==
+vuetify@4.4.2:
+  version "4.4.2"
+  resolved "https://registry.yarnpkg.com/vuetify/-/vuetify-4.4.2.tgz#263136808d02ad3a9c71fa58065eacf1f567c7ee"
+  integrity sha512-ig9LyTQHs+vFc9uRgd3bYh5ZF0AWU2qb1Po7eqGDtb2CxdFMcMM9wRM+84f5fFUeShOYgCrmjtTdXuaDaIWByA==
   dependencies:
     "@vuetify/v0" "^1.2.3"
 
