@@ -1,0 +1,1 @@
+import{Jn as e,Pn as t,Rn as n,Zn as r,dt as i,l,rr as o,zn as s}from"./index-BkLAz_Pb.js";var c=s({__name:`View`,setup(i){return(i,s)=>{let c=r(`router-view`);return e(),t(l,null,{default:o(()=>[n(c)]),_:1})}}}),a=s({__name:`Default`,setup(r){return(r,l)=>(e(),t(i,null,{default:o(()=>[n(c)]),_:1}))}});export{a as default};
