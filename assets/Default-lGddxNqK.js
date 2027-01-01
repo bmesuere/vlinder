@@ -1,0 +1,1 @@
+import{Jn as e,Pn as t,Rn as n,Zn as r,dt as i,l as a,rr as o,zn as s}from"./index-BGteFJeT.js";var c=s({__name:`View`,setup(i){return(i,s)=>{let c=r(`router-view`);return e(),t(a,null,{default:o(()=>[n(c)]),_:1})}}}),l=s({__name:`Default`,setup(r){return(r,a)=>(e(),t(i,null,{default:o(()=>[n(c)]),_:1}))}});export{l as default};
